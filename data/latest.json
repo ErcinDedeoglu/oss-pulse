@@ -1,0 +1,2182 @@
+{
+  "generated_at": "2026-12-12 13:45",
+  "repo_count": 281,
+  "trending": [
+    {
+      "name": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "pattern": "fast",
+      "weekly_gain": 18346,
+      "total_stars": 177014,
+      "health_grade": "B-",
+      "language": "TypeScript",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "spike_info": {
+        "date": "2026-12-08",
+        "gain": 3851,
+        "multiplier": 2.6
+      },
+      "is_viral_spike": false,
+      "momentum_score": 100.0,
+      "sparkline": "\u2581\u2581\u2583\u2584\u2585\u2586\u2587"
+    },
+    {
+      "name": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "pattern": "fast",
+      "weekly_gain": 7211,
+      "total_stars": 97684,
+      "health_grade": "B+",
+      "language": "TypeScript",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "spike_info": {
+        "date": "2026-12-08",
+        "gain": 1426,
+        "multiplier": 1.0
+      },
+      "is_viral_spike": false,
+      "momentum_score": 75.0,
+      "sparkline": "\u2581\u2581\u2583\u2583\u2585\u2586\u2587"
+    },
+    {
+      "name": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "pattern": "fast",
+      "weekly_gain": 6421,
+      "total_stars": 497095,
+      "health_grade": "A",
+      "language": "TypeScript",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "spike_info": {
+        "date": "2026-12-08",
+        "gain": 1367,
+        "multiplier": 0.9
+      },
+      "is_viral_spike": false,
+      "momentum_score": 68.1,
+      "sparkline": "\u2581\u2581\u2583\u2584\u2585\u2586\u2587"
+    },
+    {
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "pattern": "fast",
+      "weekly_gain": 4730,
+      "total_stars": 345383,
+      "health_grade": "A-",
+      "language": "Shell",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "spike_info": {
+        "date": "2026-12-08",
+        "gain": 968,
+        "multiplier": 1.3
+      },
+      "is_viral_spike": false,
+      "momentum_score": 68.2,
+      "sparkline": "\u2581\u2582\u2583\u2584\u2585\u2586\u2587"
+    },
+    {
+      "name": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "pattern": "fast",
+      "weekly_gain": 4481,
+      "total_stars": 210025,
+      "health_grade": "A-",
+      "language": "JavaScript",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "spike_info": {
+        "date": "2026-12-12",
+        "gain": 1096,
+        "multiplier": 1.6
+      },
+      "is_viral_spike": false,
+      "momentum_score": 69.7,
+      "sparkline": "\u2581\u2581\u2582\u2583\u2584\u2585\u2587"
+    },
+    {
+      "name": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "pattern": "fast",
+      "weekly_gain": 4374,
+      "total_stars": 139442,
+      "health_grade": "A-",
+      "language": "\u2014",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "spike_info": {
+        "date": "2026-12-06",
+        "gain": 1363,
+        "multiplier": 4.7
+      },
+      "is_viral_spike": false,
+      "momentum_score": 71.7,
+      "sparkline": "\u2581\u2582\u2583\u2584\u2585\u2586\u2587"
+    },
+    {
+      "name": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "pattern": "fast",
+      "weekly_gain": 4348,
+      "total_stars": 321588,
+      "health_grade": "A-",
+      "language": "JavaScript",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "spike_info": {
+        "date": "2026-12-08",
+        "gain": 1056,
+        "multiplier": 1.6
+      },
+      "is_viral_spike": false,
+      "momentum_score": 68.2,
+      "sparkline": "\u2581\u2581\u2583\u2584\u2585\u2586\u2587"
+    },
+    {
+      "name": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "pattern": "fast",
+      "weekly_gain": 3770,
+      "total_stars": 126306,
+      "health_grade": "A-",
+      "language": "Python",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative \u2014 voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "spike_info": {
+        "date": "2026-12-09",
+        "gain": 1271,
+        "multiplier": 2.0
+      },
+      "is_viral_spike": false,
+      "momentum_score": 89.7,
+      "sparkline": "\u2581\u2581\u2582\u2584\u2585\u2586\u2587"
+    },
+    {
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "pattern": "fast",
+      "weekly_gain": 3286,
+      "total_stars": 162829,
+      "health_grade": "A",
+      "language": "Python",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "spike_info": {
+        "date": "2026-12-08",
+        "gain": 843,
+        "multiplier": 1.8
+      },
+      "is_viral_spike": false,
+      "momentum_score": 69.5,
+      "sparkline": "\u2581\u2581\u2583\u2584\u2585\u2586\u2587"
+    },
+    {
+      "name": "sindresorhus/awesome",
+      "url": "https://github.com/sindresorhus/awesome",
+      "pattern": "fast",
+      "weekly_gain": 3275,
+      "total_stars": 551440,
+      "health_grade": "C",
+      "language": "\u2014",
+      "description": "\ud83d\ude0e Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
+      "spike_info": {
+        "date": "2026-12-10",
+        "gain": 608,
+        "multiplier": 1.1
+      },
+      "is_viral_spike": false,
+      "momentum_score": 64.5,
+      "sparkline": "\u2581\u2582\u2583\u2584\u2585\u2586\u2587"
+    },
+    {
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "pattern": "fast",
+      "weekly_gain": 3268,
+      "total_stars": 336694,
+      "health_grade": "A-",
+      "language": "Shell",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "spike_info": {
+        "date": "2026-12-07",
+        "gain": 632,
+        "multiplier": 0.9
+      },
+      "is_viral_spike": false,
+      "momentum_score": 67.4,
+      "sparkline": "\u2581\u2582\u2583\u2584\u2585\u2586\u2587"
+    },
+    {
+      "name": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "pattern": "fast",
+      "weekly_gain": 3022,
+      "total_stars": 125647,
+      "health_grade": "A-",
+      "language": "Rust",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "spike_info": {
+        "date": "2026-12-08",
+        "gain": 644,
+        "multiplier": 1.1
+      },
+      "is_viral_spike": false,
+      "momentum_score": 70.2,
+      "sparkline": "\u2581\u2582\u2583\u2584\u2585\u2586\u2587"
+    },
+    {
+      "name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "pattern": "fast",
+      "weekly_gain": 2621,
+      "total_stars": 98942,
+      "health_grade": "B+",
+      "language": "TypeScript",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "spike_info": {
+        "date": "2026-12-08",
+        "gain": 521,
+        "multiplier": 0.9
+      },
+      "is_viral_spike": false,
+      "momentum_score": 70.7,
+      "sparkline": "\u2581\u2582\u2583\u2584\u2585\u2586\u2587"
+    },
+    {
+      "name": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "pattern": "fast",
+      "weekly_gain": 2617,
+      "total_stars": 160105,
+      "health_grade": "B",
+      "language": "Python",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "spike_info": {
+        "date": "2026-12-10",
+        "gain": 499,
+        "multiplier": 1.1
+      },
+      "is_viral_spike": false,
+      "momentum_score": 68.7,
+      "sparkline": "\u2581\u2581\u2582\u2584\u2585\u2586\u2587"
+    },
+    {
+      "name": "Leonxlnx/taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "pattern": "fast",
+      "weekly_gain": 2498,
+      "total_stars": 128558,
+      "health_grade": "A-",
+      "language": "JavaScript",
+      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+      "spike_info": {
+        "date": "2026-12-08",
+        "gain": 463,
+        "multiplier": 1.0
+      },
+      "is_viral_spike": false,
+      "momentum_score": 66.3,
+      "sparkline": "\u2581\u2582\u2583\u2584\u2585\u2586\u2587"
+    },
+    {
+      "name": "deepseek-ai/deepseek-harness",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "pattern": "fast",
+      "weekly_gain": 2474,
+      "total_stars": 293807,
+      "health_grade": "B",
+      "language": "TypeScript",
+      "description": "DeepSeek Harness: Everything is a Plugin.",
+      "spike_info": {
+        "date": "2026-12-08",
+        "gain": 491,
+        "multiplier": 1.0
+      },
+      "is_viral_spike": false,
+      "momentum_score": 66.4,
+      "sparkline": "\u2581\u2581\u2583\u2583\u2584\u2586\u2587"
+    },
+    {
+      "name": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "pattern": "fast",
+      "weekly_gain": 2437,
+      "total_stars": 207283,
+      "health_grade": "C-",
+      "language": "Python",
+      "description": "Public repository for Agent Skills",
+      "spike_info": {
+        "date": "2026-12-10",
+        "gain": 462,
+        "multiplier": 1.0
+      },
+      "is_viral_spike": false,
+      "momentum_score": 67.9,
+      "sparkline": "\u2581\u2581\u2583\u2584\u2585\u2586\u2587"
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "pattern": "fast",
+      "weekly_gain": 2325,
+      "total_stars": 219642,
+      "health_grade": "B+",
+      "language": "TypeScript",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "spike_info": {
+        "date": "2026-12-08",
+        "gain": 485,
+        "multiplier": 0.7
+      },
+      "is_viral_spike": false,
+      "momentum_score": 67.6,
+      "sparkline": "\u2581\u2581\u2583\u2584\u2584\u2586\u2587"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "pattern": "fast",
+      "weekly_gain": 2272,
+      "total_stars": 270873,
+      "health_grade": "B+",
+      "language": "Python",
+      "description": "The agent that grows with you",
+      "spike_info": {
+        "date": "2026-12-11",
+        "gain": 674,
+        "multiplier": 2.8
+      },
+      "is_viral_spike": false,
+      "momentum_score": 91.3,
+      "sparkline": "\u2581\u2581\u2582\u2583\u2584\u2586\u2587"
+    },
+    {
+      "name": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "pattern": "viral",
+      "weekly_gain": 2265,
+      "total_stars": 83572,
+      "health_grade": "B+",
+      "language": "Python",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "spike_info": {
+        "date": "2026-12-08",
+        "gain": 533,
+        "multiplier": 7.8
+      },
+      "is_viral_spike": true,
+      "momentum_score": 100,
+      "sparkline": "\u2581\u2582\u2583\u2584\u2585\u2586\u2587"
+    },
+    {
+      "name": "awesome-selfhosted/awesome-selfhosted",
+      "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+      "pattern": "fast",
+      "weekly_gain": 1950,
+      "total_stars": 345510,
+      "health_grade": "B-",
+      "language": "\u2014",
+      "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
+      "spike_info": {
+        "date": "2026-12-08",
+        "gain": 358,
+        "multiplier": 1.2
+      },
+      "is_viral_spike": false,
+      "momentum_score": 63.9,
+      "sparkline": "\u2581\u2582\u2583\u2584\u2585\u2586\u2587"
+    },
+    {
+      "name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "pattern": "viral",
+      "weekly_gain": 1716,
+      "total_stars": 93246,
+      "health_grade": "A-",
+      "language": "TypeScript",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server \u2014 live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "spike_info": {
+        "date": "2026-12-11",
+        "gain": 677,
+        "multiplier": 15.7
+      },
+      "is_viral_spike": true,
+      "momentum_score": 100,
+      "sparkline": "\u2581\u2581\u2581\u2581\u2582\u2585\u2587"
+    },
+    {
+      "name": "yt-dlp/yt-dlp",
+      "url": "https://github.com/yt-dlp/yt-dlp",
+      "pattern": "fast",
+      "weekly_gain": 1631,
+      "total_stars": 214870,
+      "health_grade": "B",
+      "language": "Python",
+      "description": "A feature-rich command-line audio/video downloader",
+      "spike_info": {
+        "date": "2026-12-08",
+        "gain": 329,
+        "multiplier": 1.3
+      },
+      "is_viral_spike": false,
+      "momentum_score": 63.3,
+      "sparkline": "\u2581\u2581\u2583\u2584\u2585\u2586\u2587"
+    },
+    {
+      "name": "multica-ai/andrej-karpathy-skills",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "pattern": "fast",
+      "weekly_gain": 1554,
+      "total_stars": 240379,
+      "health_grade": "F",
+      "language": "\u2014",
+      "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+      "spike_info": {
+        "date": "2026-12-12",
+        "gain": 353,
+        "multiplier": 1.3
+      },
+      "is_viral_spike": false,
+      "momentum_score": 61.9,
+      "sparkline": "\u2581\u2581\u2582\u2583\u2584\u2585\u2587"
+    },
+    {
+      "name": "rustdesk/rustdesk",
+      "url": "https://github.com/rustdesk/rustdesk",
+      "pattern": "fast",
+      "weekly_gain": 1411,
+      "total_stars": 134834,
+      "health_grade": "A-",
+      "language": "Rust",
+      "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+      "spike_info": {
+        "date": "2026-12-08",
+        "gain": 302,
+        "multiplier": 1.7
+      },
+      "is_viral_spike": false,
+      "momentum_score": 72.8,
+      "sparkline": "\u2581\u2581\u2583\u2584\u2585\u2586\u2587"
+    },
+    {
+      "name": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "pattern": "fast",
+      "weekly_gain": 1385,
+      "total_stars": 124298,
+      "health_grade": "A-",
+      "language": "JavaScript",
+      "description": "Production-grade engineering skills for AI coding agents.",
+      "spike_info": {
+        "date": "2026-12-08",
+        "gain": 307,
+        "multiplier": 0
+      },
+      "is_viral_spike": false,
+      "momentum_score": 70.1,
+      "sparkline": "\u2581\u2581\u2583\u2584\u2585\u2586\u2587"
+    },
+    {
+      "name": "521xueweihan/HelloGitHub",
+      "url": "https://github.com/521xueweihan/HelloGitHub",
+      "pattern": "fast",
+      "weekly_gain": 1382,
+      "total_stars": 194629,
+      "health_grade": "D+",
+      "language": "Python",
+      "description": ":octocat: \u5206\u4eab GitHub \u4e0a\u6709\u8da3\u3001\u5165\u95e8\u7ea7\u7684\u5f00\u6e90\u9879\u76ee\u3002Share interesting, entry-level open source projects on GitHub.",
+      "spike_info": {
+        "date": "2026-12-08",
+        "gain": 303,
+        "multiplier": 1.5
+      },
+      "is_viral_spike": false,
+      "momentum_score": 70.2,
+      "sparkline": "\u2581\u2582\u2583\u2584\u2585\u2586\u2587"
+    },
+    {
+      "name": "vinta/awesome-python",
+      "url": "https://github.com/vinta/awesome-python",
+      "pattern": "fast",
+      "weekly_gain": 1375,
+      "total_stars": 339594,
+      "health_grade": "B",
+      "language": "Python",
+      "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+      "spike_info": {
+        "date": "2026-12-08",
+        "gain": 279,
+        "multiplier": 1.7
+      },
+      "is_viral_spike": false,
+      "momentum_score": 83.2,
+      "sparkline": "\u2581\u2582\u2583\u2584\u2585\u2585\u2587"
+    },
+    {
+      "name": "avelino/awesome-go",
+      "url": "https://github.com/avelino/awesome-go",
+      "pattern": "fast",
+      "weekly_gain": 1371,
+      "total_stars": 199136,
+      "health_grade": "B+",
+      "language": "Go",
+      "description": "A curated list of awesome Go frameworks, libraries and software",
+      "spike_info": {
+        "date": "2026-12-08",
+        "gain": 396,
+        "multiplier": 2.2
+      },
+      "is_viral_spike": false,
+      "momentum_score": 81.0,
+      "sparkline": "\u2581\u2581\u2583\u2584\u2585\u2586\u2587"
+    },
+    {
+      "name": "OpenMontageInc/OpenMontage",
+      "url": "https://github.com/OpenMontageInc/OpenMontage",
+      "pattern": "fast",
+      "weekly_gain": 1369,
+      "total_stars": 87132,
+      "health_grade": "A-",
+      "language": "Python",
+      "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",
+      "spike_info": {
+        "date": "2026-12-08",
+        "gain": 301,
+        "multiplier": 1.2
+      },
+      "is_viral_spike": false,
+      "momentum_score": 64.4,
+      "sparkline": "\u2581\u2581\u2583\u2584\u2585\u2586\u2587"
+    },
+    {
+      "name": "farion1231/cc-switch",
+      "url": "https://github.com/farion1231/cc-switch",
+      "pattern": "fast",
+      "weekly_gain": 1319,
+      "total_stars": 160694,
+      "health_grade": "B+",
+      "language": "Rust",
+      "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+      "spike_info": {
+        "date": "2026-12-08",
+        "gain": 280,
+        "multiplier": 1.2
+      },
+      "is_viral_spike": false,
+      "momentum_score": 61.7,
+      "sparkline": "\u2581\u2581\u2583\u2584\u2585\u2586\u2587"
+    },
+    {
+      "name": "rohitg00/ai-engineering-from-scratch",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "pattern": "fast",
+      "weekly_gain": 1319,
+      "total_stars": 83080,
+      "health_grade": "A",
+      "language": "Python",
+      "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "spike_info": {
+        "date": "2026-12-09",
+        "gain": 587,
+        "multiplier": 4.2
+      },
+      "is_viral_spike": false,
+      "momentum_score": 89.1,
+      "sparkline": "\u2581\u2581\u2582\u2585\u2586\u2586\u2587"
+    },
+    {
+      "name": "anomalyco/opencode",
+      "url": "https://github.com/anomalyco/opencode",
+      "pattern": "fast",
+      "weekly_gain": 1305,
+      "total_stars": 232586,
+      "health_grade": "B",
+      "language": "TypeScript",
+      "description": "The open source coding agent.",
+      "spike_info": {
+        "date": "2026-12-08",
+        "gain": 276,
+        "multiplier": 1.3
+      },
+      "is_viral_spike": false,
+      "momentum_score": 59.6,
+      "sparkline": "\u2581\u2581\u2583\u2584\u2585\u2586\u2587"
+    },
+    {
+      "name": "public-apis/public-apis",
+      "url": "https://github.com/public-apis/public-apis",
+      "pattern": "fast",
+      "weekly_gain": 1289,
+      "total_stars": 504449,
+      "health_grade": "B+",
+      "language": "Python",
+      "description": "A collective list of free APIs",
+      "spike_info": {
+        "date": "2026-12-10",
+        "gain": 256,
+        "multiplier": 1.3
+      },
+      "is_viral_spike": false,
+      "momentum_score": 74.0,
+      "sparkline": "\u2581\u2582\u2583\u2584\u2585\u2586\u2587"
+    },
+    {
+      "name": "github/spec-kit",
+      "url": "https://github.com/github/spec-kit",
+      "pattern": "fast",
+      "weekly_gain": 1264,
+      "total_stars": 155286,
+      "health_grade": "A-",
+      "language": "Python",
+      "description": "\ud83d\udcab Toolkit to help you get started with SDD or any other process!",
+      "spike_info": {
+        "date": "2026-12-08",
+        "gain": 239,
+        "multiplier": 1.2
+      },
+      "is_viral_spike": false,
+      "momentum_score": 74.2,
+      "sparkline": "\u2581\u2581\u2583\u2584\u2585\u2586\u2587"
+    },
+    {
+      "name": "clash-verge-rev/clash-verge-rev",
+      "url": "https://github.com/clash-verge-rev/clash-verge-rev",
+      "pattern": "fast",
+      "weekly_gain": 1211,
+      "total_stars": 163934,
+      "health_grade": "B+",
+      "language": "TypeScript",
+      "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
+      "spike_info": {
+        "date": "2026-12-08",
+        "gain": 249,
+        "multiplier": 1.2
+      },
+      "is_viral_spike": false,
+      "momentum_score": 60.3,
+      "sparkline": "\u2581\u2581\u2583\u2584\u2585\u2586\u2587"
+    },
+    {
+      "name": "codecrafters-io/build-your-own-x",
+      "url": "https://github.com/codecrafters-io/build-your-own-x",
+      "pattern": "fast",
+      "weekly_gain": 1199,
+      "total_stars": 568844,
+      "health_grade": "C-",
+      "language": "Markdown",
+      "description": "Master programming by recreating your favorite technologies from scratch.",
+      "spike_info": {
+        "date": "2026-12-10",
+        "gain": 257,
+        "multiplier": 1.1
+      },
+      "is_viral_spike": false,
+      "momentum_score": 53.7,
+      "sparkline": "\u2581\u2581\u2583\u2583\u2585\u2586\u2587"
+    },
+    {
+      "name": "JuliusBrussee/caveman",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "pattern": "fast",
+      "weekly_gain": 1192,
+      "total_stars": 126308,
+      "health_grade": "B+",
+      "language": "Go",
+      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "spike_info": {
+        "date": "2026-12-10",
+        "gain": 241,
+        "multiplier": 1.0
+      },
+      "is_viral_spike": false,
+      "momentum_score": 61.8,
+      "sparkline": "\u2581\u2581\u2582\u2584\u2585\u2586\u2587"
+    },
+    {
+      "name": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "pattern": "fast",
+      "weekly_gain": 1190,
+      "total_stars": 138909,
+      "health_grade": "B",
+      "language": "C++",
+      "description": "LLM inference in C/C++",
+      "spike_info": {
+        "date": "2026-12-06",
+        "gain": 382,
+        "multiplier": 3.1
+      },
+      "is_viral_spike": false,
+      "momentum_score": 73.7,
+      "sparkline": "\u2581\u2582\u2583\u2584\u2585\u2586\u2587"
+    },
+    {
+      "name": "microsoft/markitdown",
+      "url": "https://github.com/microsoft/markitdown",
+      "pattern": "fast",
+      "weekly_gain": 1172,
+      "total_stars": 201134,
+      "health_grade": "B",
+      "language": "Python",
+      "description": "Python tool for converting files and office documents to Markdown.",
+      "spike_info": {
+        "date": "2026-12-12",
+        "gain": 217,
+        "multiplier": 1.0
+      },
+      "is_viral_spike": false,
+      "momentum_score": 77.6,
+      "sparkline": "\u2581\u2581\u2582\u2583\u2584\u2585\u2587"
+    },
+    {
+      "name": "harry0703/MoneyPrinterTurbo",
+      "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+      "pattern": "fast",
+      "weekly_gain": 1153,
+      "total_stars": 148897,
+      "health_grade": "A",
+      "language": "Python",
+      "description": "\u5229\u7528 AI \u5927\u6a21\u578b\u548c\u81ea\u52a8\u5316\u5de5\u4f5c\u6d41\uff0c\u6839\u636e\u4e3b\u9898\u6216\u5173\u952e\u8bcd\u4e00\u952e\u751f\u6210\u9ad8\u6e05\u77ed\u89c6\u9891\u3002Generate HD short videos from a topic or keyword with an automated AI workflow.",
+      "spike_info": {
+        "date": "2026-12-07",
+        "gain": 349,
+        "multiplier": 1.7
+      },
+      "is_viral_spike": false,
+      "momentum_score": 60.2,
+      "sparkline": "\u2581\u2582\u2584\u2584\u2585\u2586\u2587"
+    },
+    {
+      "name": "garrytan/gstack",
+      "url": "https://github.com/garrytan/gstack",
+      "pattern": "viral",
+      "weekly_gain": 1080,
+      "total_stars": 143709,
+      "health_grade": "A-",
+      "language": "TypeScript",
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+      "spike_info": {
+        "date": "2026-12-10",
+        "gain": 287,
+        "multiplier": 5.5
+      },
+      "is_viral_spike": true,
+      "momentum_score": 94.5,
+      "sparkline": "\u2581\u2581\u2582\u2582\u2584\u2586\u2587"
+    },
+    {
+      "name": "earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi",
+      "pattern": "fast",
+      "weekly_gain": 1074,
+      "total_stars": 126877,
+      "health_grade": "B+",
+      "language": "TypeScript",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "spike_info": {
+        "date": "2026-12-08",
+        "gain": 218,
+        "multiplier": 1.2
+      },
+      "is_viral_spike": false,
+      "momentum_score": 60.2,
+      "sparkline": "\u2581\u2581\u2583\u2584\u2585\u2586\u2587"
+    },
+    {
+      "name": "ahujasid/mcp-for-blender",
+      "url": "https://github.com/ahujasid/mcp-for-blender",
+      "pattern": "fast",
+      "weekly_gain": 1042,
+      "total_stars": 38501,
+      "health_grade": "B+",
+      "language": "Python",
+      "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
+      "spike_info": {
+        "date": "2026-12-07",
+        "gain": 196,
+        "multiplier": 0
+      },
+      "is_viral_spike": false,
+      "momentum_score": 71.0,
+      "sparkline": "\u2581\u2582\u2583\u2584\u2585\u2585\u2587"
+    },
+    {
+      "name": "msitarzewski/agency-agents",
+      "url": "https://github.com/msitarzewski/agency-agents",
+      "pattern": "fast",
+      "weekly_gain": 1041,
+      "total_stars": 174326,
+      "health_grade": "B+",
+      "language": "Shell",
+      "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
+      "spike_info": {
+        "date": "2026-12-10",
+        "gain": 199,
+        "multiplier": 0.8
+      },
+      "is_viral_spike": false,
+      "momentum_score": 58.1,
+      "sparkline": "\u2581\u2581\u2582\u2583\u2585\u2586\u2587"
+    },
+    {
+      "name": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "pattern": "viral",
+      "weekly_gain": 1023,
+      "total_stars": 92377,
+      "health_grade": "A-",
+      "language": "C++",
+      "description": "Bitcoin Core integration/staging tree",
+      "spike_info": {
+        "date": "2026-12-07",
+        "gain": 475,
+        "multiplier": 24.4
+      },
+      "is_viral_spike": true,
+      "momentum_score": 95.4,
+      "sparkline": "\u2581\u2583\u2585\u2586\u2586\u2586\u2587"
+    },
+    {
+      "name": "ZhuLinsen/daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "pattern": "fast",
+      "weekly_gain": 997,
+      "total_stars": 77213,
+      "health_grade": "A+",
+      "language": "Python",
+      "description": "LLM \u9a71\u52a8\u7684\u591a\u5e02\u573a\u80a1\u7968\u667a\u80fd\u5206\u6790\u7cfb\u7edf\uff1a\u591a\u6e90\u884c\u60c5\u3001\u5b9e\u65f6\u65b0\u95fb\u3001\u51b3\u7b56\u770b\u677f\u4e0e\u81ea\u52a8\u63a8\u9001\uff0c\u652f\u6301\u96f6\u6210\u672c\u5b9a\u65f6\u8fd0\u884c\u3002  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "spike_info": {
+        "date": "2026-12-08",
+        "gain": 271,
+        "multiplier": 1.2
+      },
+      "is_viral_spike": false,
+      "momentum_score": 73.7,
+      "sparkline": "\u2581\u2582\u2584\u2585\u2586\u2586\u2587"
+    },
+    {
+      "name": "ai-job-search-dev/ai-job-search",
+      "url": "https://github.com/ai-job-search-dev/ai-job-search",
+      "pattern": "fast",
+      "weekly_gain": 992,
+      "total_stars": 75685,
+      "health_grade": "A+",
+      "language": "Python",
+      "description": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.",
+      "spike_info": {
+        "date": "2026-12-10",
+        "gain": 192,
+        "multiplier": 1.4
+      },
+      "is_viral_spike": false,
+      "momentum_score": 81.3,
+      "sparkline": "\u2581\u2581\u2582\u2583\u2585\u2586\u2587"
+    },
+    {
+      "name": "microsoft/ai-agents-for-beginners",
+      "url": "https://github.com/microsoft/ai-agents-for-beginners",
+      "pattern": "fast",
+      "weekly_gain": 969,
+      "total_stars": 82928,
+      "health_grade": "A+",
+      "language": "Jupyter Notebook",
+      "description": "18 Lessons to Get Started Building AI Agents",
+      "spike_info": {
+        "date": "2026-12-07",
+        "gain": 248,
+        "multiplier": 2.4
+      },
+      "is_viral_spike": false,
+      "momentum_score": 81.4,
+      "sparkline": "\u2581\u2582\u2584\u2584\u2585\u2586\u2587"
+    },
+    {
+      "name": "D4Vinci/Scrapling",
+      "url": "https://github.com/D4Vinci/Scrapling",
+      "pattern": "fast",
+      "weekly_gain": 939,
+      "total_stars": 109137,
+      "health_grade": "A",
+      "language": "Python",
+      "description": "\ud83d\udd77\ufe0f The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
+      "spike_info": {
+        "date": "2026-12-10",
+        "gain": 227,
+        "multiplier": 0.9
+      },
+      "is_viral_spike": false,
+      "momentum_score": 59.4,
+      "sparkline": "\u2581\u2581\u2582\u2583\u2585\u2586\u2587"
+    }
+  ],
+  "health_scores": [
+    {
+      "name": "ZhuLinsen/daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "score": 100.0,
+      "grade": "A+",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 100,
+        "engagement": 100,
+        "issues": 100,
+        "quality": 100
+      },
+      "penalties": [],
+      "stars": 77213,
+      "language": "Python"
+    },
+    {
+      "name": "microsoft/ai-agents-for-beginners",
+      "url": "https://github.com/microsoft/ai-agents-for-beginners",
+      "score": 98.5,
+      "grade": "A+",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 100,
+        "engagement": 100,
+        "issues": 100,
+        "quality": 90
+      },
+      "penalties": [],
+      "stars": 82928,
+      "language": "Jupyter Notebook"
+    },
+    {
+      "name": "ai-job-search-dev/ai-job-search",
+      "url": "https://github.com/ai-job-search-dev/ai-job-search",
+      "score": 97.8,
+      "grade": "A+",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 100,
+        "engagement": 100,
+        "issues": 100,
+        "quality": 85
+      },
+      "penalties": [],
+      "stars": 75685,
+      "language": "Python"
+    },
+    {
+      "name": "microsoft/generative-ai-for-beginners",
+      "url": "https://github.com/microsoft/generative-ai-for-beginners",
+      "score": 95.8,
+      "grade": "A+",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 90,
+        "engagement": 100,
+        "issues": 100,
+        "quality": 85
+      },
+      "penalties": [],
+      "stars": 125259,
+      "language": "Jupyter Notebook"
+    },
+    {
+      "name": "sansan0/TrendRadar",
+      "url": "https://github.com/sansan0/TrendRadar",
+      "score": 95.5,
+      "grade": "A+",
+      "breakdown": {
+        "activity": 90,
+        "popularity": 100,
+        "engagement": 100,
+        "issues": 100,
+        "quality": 90
+      },
+      "penalties": [],
+      "stars": 64334,
+      "language": "TypeScript"
+    },
+    {
+      "name": "Snailclimb/JavaGuide",
+      "url": "https://github.com/Snailclimb/JavaGuide",
+      "score": 95.0,
+      "grade": "A+",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 90,
+        "engagement": 85,
+        "issues": 100,
+        "quality": 100
+      },
+      "penalties": [],
+      "stars": 159864,
+      "language": "JavaScript"
+    },
+    {
+      "name": "ultraworkers/claw-code",
+      "url": "https://github.com/ultraworkers/claw-code",
+      "score": 94.8,
+      "grade": "A",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 100,
+        "engagement": 100,
+        "issues": 100,
+        "quality": 65
+      },
+      "penalties": [],
+      "stars": 194599,
+      "language": "Rust"
+    },
+    {
+      "name": "twbs/bootstrap",
+      "url": "https://github.com/twbs/bootstrap",
+      "score": 94.5,
+      "grade": "A",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 80,
+        "engagement": 100,
+        "issues": 90,
+        "quality": 100
+      },
+      "penalties": [],
+      "stars": 175187,
+      "language": "JavaScript"
+    },
+    {
+      "name": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "score": 93.2,
+      "grade": "A",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 100,
+        "engagement": 85,
+        "issues": 75,
+        "quality": 100
+      },
+      "penalties": [],
+      "stars": 497095,
+      "language": "TypeScript"
+    },
+    {
+      "name": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "score": 92.5,
+      "grade": "A",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 100,
+        "engagement": 100,
+        "issues": 75,
+        "quality": 75
+      },
+      "penalties": [],
+      "stars": 38615,
+      "language": "Go"
+    },
+    {
+      "name": "rohitg00/ai-engineering-from-scratch",
+      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+      "score": 92.5,
+      "grade": "A",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 100,
+        "engagement": 70,
+        "issues": 90,
+        "quality": 100
+      },
+      "penalties": [],
+      "stars": 83080,
+      "language": "Python"
+    },
+    {
+      "name": "anuraghazra/github-readme-stats",
+      "url": "https://github.com/anuraghazra/github-readme-stats",
+      "score": 92.2,
+      "grade": "A",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 80,
+        "engagement": 100,
+        "issues": 75,
+        "quality": 100
+      },
+      "penalties": [],
+      "stars": 79840,
+      "language": "JavaScript"
+    },
+    {
+      "name": "Significant-Gravitas/AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "score": 91.8,
+      "grade": "A",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 100,
+        "engagement": 85,
+        "issues": 75,
+        "quality": 90
+      },
+      "penalties": [],
+      "stars": 188470,
+      "language": "Python"
+    },
+    {
+      "name": "harry0703/MoneyPrinterTurbo",
+      "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+      "score": 91.8,
+      "grade": "A",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 100,
+        "engagement": 70,
+        "issues": 100,
+        "quality": 85
+      },
+      "penalties": [],
+      "stars": 148897,
+      "language": "Python"
+    },
+    {
+      "name": "zhayujie/CowAgent",
+      "url": "https://github.com/zhayujie/CowAgent",
+      "score": 91.5,
+      "grade": "A",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 80,
+        "engagement": 85,
+        "issues": 90,
+        "quality": 100
+      },
+      "penalties": [],
+      "stars": 48316,
+      "language": "Python"
+    },
+    {
+      "name": "D4Vinci/Scrapling",
+      "url": "https://github.com/D4Vinci/Scrapling",
+      "score": 91.0,
+      "grade": "A",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 100,
+        "engagement": 55,
+        "issues": 100,
+        "quality": 100
+      },
+      "penalties": [],
+      "stars": 109137,
+      "language": "Python"
+    },
+    {
+      "name": "JCodesMore/ai-website-cloner-template",
+      "url": "https://github.com/JCodesMore/ai-website-cloner-template",
+      "score": 91.0,
+      "grade": "A",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 100,
+        "engagement": 55,
+        "issues": 100,
+        "quality": 100
+      },
+      "penalties": [],
+      "stars": 41042,
+      "language": "TypeScript"
+    },
+    {
+      "name": "TauricResearch/TradingAgents",
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "score": 91.0,
+      "grade": "A",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 100,
+        "engagement": 70,
+        "issues": 90,
+        "quality": 90
+      },
+      "penalties": [],
+      "stars": 126143,
+      "language": "TypeScript"
+    },
+    {
+      "name": "freeCodeCamp/freeCodeCamp",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "score": 91.0,
+      "grade": "A",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 100,
+        "engagement": 55,
+        "issues": 100,
+        "quality": 100
+      },
+      "penalties": [],
+      "stars": 460186,
+      "language": "TypeScript"
+    },
+    {
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "score": 91.0,
+      "grade": "A",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 100,
+        "engagement": 55,
+        "issues": 100,
+        "quality": 100
+      },
+      "penalties": [],
+      "stars": 162829,
+      "language": "Python"
+    },
+    {
+      "name": "TheAlgorithms/Python",
+      "url": "https://github.com/TheAlgorithms/Python",
+      "score": 90.5,
+      "grade": "A",
+      "breakdown": {
+        "activity": 90,
+        "popularity": 90,
+        "engagement": 85,
+        "issues": 100,
+        "quality": 90
+      },
+      "penalties": [],
+      "stars": 226768,
+      "language": "Python"
+    },
+    {
+      "name": "rasbt/LLMs-from-scratch",
+      "url": "https://github.com/rasbt/LLMs-from-scratch",
+      "score": 90.5,
+      "grade": "A",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 90,
+        "engagement": 70,
+        "issues": 100,
+        "quality": 90
+      },
+      "penalties": [],
+      "stars": 109867,
+      "language": "Jupyter Notebook"
+    },
+    {
+      "name": "Shubhamsaboo/awesome-llm-apps",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "score": 90.2,
+      "grade": "A",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 100,
+        "engagement": 55,
+        "issues": 100,
+        "quality": 95
+      },
+      "penalties": [],
+      "stars": 147712,
+      "language": "Python"
+    },
+    {
+      "name": "asgeirtj/system_prompts_leaks",
+      "url": "https://github.com/asgeirtj/system_prompts_leaks",
+      "score": 90.2,
+      "grade": "A",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 100,
+        "engagement": 70,
+        "issues": 100,
+        "quality": 75
+      },
+      "penalties": [],
+      "stars": 74537,
+      "language": "Python"
+    },
+    {
+      "name": "LibreSpark/LibreTV",
+      "url": "https://github.com/LibreSpark/LibreTV",
+      "score": 90.0,
+      "grade": "A",
+      "breakdown": {
+        "activity": 90,
+        "popularity": 80,
+        "engagement": 100,
+        "issues": 100,
+        "quality": 80
+      },
+      "penalties": [],
+      "stars": 27601,
+      "language": "TypeScript"
+    },
+    {
+      "name": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "score": 89.5,
+      "grade": "A-",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 100,
+        "engagement": 55,
+        "issues": 100,
+        "quality": 90
+      },
+      "penalties": [],
+      "stars": 126306,
+      "language": "Python"
+    },
+    {
+      "name": "f/prompts.chat",
+      "url": "https://github.com/f/prompts.chat",
+      "score": 89.5,
+      "grade": "A-",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 100,
+        "engagement": 55,
+        "issues": 100,
+        "quality": 90
+      },
+      "penalties": [],
+      "stars": 179892,
+      "language": "MDX"
+    },
+    {
+      "name": "nilbuild/developer-roadmap",
+      "url": "https://github.com/nilbuild/developer-roadmap",
+      "score": 89.5,
+      "grade": "A-",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 100,
+        "engagement": 55,
+        "issues": 100,
+        "quality": 90
+      },
+      "penalties": [],
+      "stars": 373732,
+      "language": "TypeScript"
+    },
+    {
+      "name": "DayuanJiang/next-ai-draw-io",
+      "url": "https://github.com/DayuanJiang/next-ai-draw-io",
+      "score": 89.0,
+      "grade": "A-",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 90,
+        "engagement": 55,
+        "issues": 100,
+        "quality": 100
+      },
+      "penalties": [],
+      "stars": 37519,
+      "language": "TypeScript"
+    },
+    {
+      "name": "huggingface/transformers",
+      "url": "https://github.com/huggingface/transformers",
+      "score": 89.0,
+      "grade": "A-",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 90,
+        "engagement": 85,
+        "issues": 60,
+        "quality": 100
+      },
+      "penalties": [],
+      "stars": 169747,
+      "language": "Python"
+    },
+    {
+      "name": "rustdesk/rustdesk",
+      "url": "https://github.com/rustdesk/rustdesk",
+      "score": 89.0,
+      "grade": "A-",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 90,
+        "engagement": 70,
+        "issues": 90,
+        "quality": 90
+      },
+      "penalties": [],
+      "stars": 134834,
+      "language": "Rust"
+    },
+    {
+      "name": "garrytan/gstack",
+      "url": "https://github.com/garrytan/gstack",
+      "score": 88.8,
+      "grade": "A-",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 100,
+        "engagement": 55,
+        "issues": 100,
+        "quality": 85
+      },
+      "penalties": [],
+      "stars": 143709,
+      "language": "TypeScript"
+    },
+    {
+      "name": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "score": 88.8,
+      "grade": "A-",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 100,
+        "engagement": 70,
+        "issues": 75,
+        "quality": 90
+      },
+      "penalties": [],
+      "stars": 93246,
+      "language": "TypeScript"
+    },
+    {
+      "name": "mrdoob/three.js",
+      "url": "https://github.com/mrdoob/three.js",
+      "score": 88.8,
+      "grade": "A-",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 70,
+        "engagement": 100,
+        "issues": 75,
+        "quality": 90
+      },
+      "penalties": [],
+      "stars": 120946,
+      "language": "JavaScript"
+    },
+    {
+      "name": "Leonxlnx/taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "score": 88.0,
+      "grade": "A-",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 100,
+        "engagement": 40,
+        "issues": 100,
+        "quality": 100
+      },
+      "penalties": [],
+      "stars": 128558,
+      "language": "JavaScript"
+    },
+    {
+      "name": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "score": 88.0,
+      "grade": "A-",
+      "breakdown": {
+        "activity": 90,
+        "popularity": 100,
+        "engagement": 55,
+        "issues": 100,
+        "quality": 100
+      },
+      "penalties": [],
+      "stars": 321588,
+      "language": "JavaScript"
+    },
+    {
+      "name": "jeecgboot/JeecgBoot",
+      "url": "https://github.com/jeecgboot/JeecgBoot",
+      "score": 88.0,
+      "grade": "A-",
+      "breakdown": {
+        "activity": 80,
+        "popularity": 70,
+        "engagement": 100,
+        "issues": 100,
+        "quality": 100
+      },
+      "penalties": [],
+      "stars": 48783,
+      "language": "Java"
+    },
+    {
+      "name": "open-webui/open-webui",
+      "url": "https://github.com/open-webui/open-webui",
+      "score": 88.0,
+      "grade": "A-",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 100,
+        "engagement": 55,
+        "issues": 90,
+        "quality": 90
+      },
+      "penalties": [],
+      "stars": 160882,
+      "language": "Svelte"
+    },
+    {
+      "name": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "score": 88.0,
+      "grade": "A-",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 100,
+        "engagement": 40,
+        "issues": 100,
+        "quality": 100
+      },
+      "penalties": [],
+      "stars": 125647,
+      "language": "Rust"
+    },
+    {
+      "name": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "score": 88.0,
+      "grade": "A-",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 100,
+        "engagement": 40,
+        "issues": 100,
+        "quality": 100
+      },
+      "penalties": [],
+      "stars": 69835,
+      "language": "HTML"
+    },
+    {
+      "name": "thedotmack/claude-mem",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "score": 88.0,
+      "grade": "A-",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 100,
+        "engagement": 40,
+        "issues": 100,
+        "quality": 100
+      },
+      "penalties": [],
+      "stars": 122662,
+      "language": "TypeScript"
+    },
+    {
+      "name": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "score": 87.5,
+      "grade": "A-",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 90,
+        "engagement": 85,
+        "issues": 60,
+        "quality": 90
+      },
+      "penalties": [],
+      "stars": 213921,
+      "language": "TypeScript"
+    },
+    {
+      "name": "react/react",
+      "url": "https://github.com/react/react",
+      "score": 87.5,
+      "grade": "A-",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 90,
+        "engagement": 85,
+        "issues": 60,
+        "quality": 90
+      },
+      "penalties": [],
+      "stars": 252550,
+      "language": "JavaScript"
+    },
+    {
+      "name": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "score": 87.2,
+      "grade": "A-",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 100,
+        "engagement": 55,
+        "issues": 75,
+        "quality": 100
+      },
+      "penalties": [],
+      "stars": 139442,
+      "language": "\u2014"
+    },
+    {
+      "name": "spring-projects/spring-boot",
+      "url": "https://github.com/spring-projects/spring-boot",
+      "score": 87.2,
+      "grade": "A-",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 70,
+        "engagement": 100,
+        "issues": 60,
+        "quality": 95
+      },
+      "penalties": [],
+      "stars": 81902,
+      "language": "Java"
+    },
+    {
+      "name": "ant-design/ant-design",
+      "url": "https://github.com/ant-design/ant-design",
+      "score": 87.0,
+      "grade": "A-",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 80,
+        "engagement": 100,
+        "issues": 40,
+        "quality": 100
+      },
+      "penalties": [],
+      "stars": 100560,
+      "language": "TypeScript"
+    },
+    {
+      "name": "mui/material-ui",
+      "url": "https://github.com/mui/material-ui",
+      "score": 87.0,
+      "grade": "A-",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 80,
+        "engagement": 100,
+        "issues": 40,
+        "quality": 100
+      },
+      "penalties": [],
+      "stars": 99479,
+      "language": "JavaScript"
+    },
+    {
+      "name": "ohmyzsh/ohmyzsh",
+      "url": "https://github.com/ohmyzsh/ohmyzsh",
+      "score": 87.0,
+      "grade": "A-",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 80,
+        "engagement": 55,
+        "issues": 100,
+        "quality": 100
+      },
+      "penalties": [],
+      "stars": 191156,
+      "language": "Shell"
+    },
+    {
+      "name": "tensorflow/tensorflow",
+      "url": "https://github.com/tensorflow/tensorflow",
+      "score": 87.0,
+      "grade": "A-",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 80,
+        "engagement": 100,
+        "issues": 40,
+        "quality": 100
+      },
+      "penalties": [],
+      "stars": 201293,
+      "language": "C++"
+    },
+    {
+      "name": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "score": 86.5,
+      "grade": "A-",
+      "breakdown": {
+        "activity": 100,
+        "popularity": 100,
+        "engagement": 40,
+        "issues": 90,
+        "quality": 100
+      },
+      "penalties": [],
+      "stars": 210025,
+      "language": "JavaScript"
+    }
+  ],
+  "organizations": [
+    {
+      "org": "microsoft",
+      "repo_count": 9,
+      "total_stars": 992562,
+      "total_forks": 199024,
+      "avg_stars": 110284,
+      "avg_health": 74.2,
+      "avg_momentum": 50.3,
+      "top_language": "Jupyter Notebook",
+      "top_repo": "microsoft/AI-For-Beginners"
+    },
+    {
+      "org": "codecrafters-io",
+      "repo_count": 1,
+      "total_stars": 568844,
+      "total_forks": 53090,
+      "avg_stars": 568844,
+      "avg_health": 59.5,
+      "avg_momentum": 53.7,
+      "top_language": "Markdown",
+      "top_repo": "codecrafters-io/build-your-own-x"
+    },
+    {
+      "org": "sindresorhus",
+      "repo_count": 1,
+      "total_stars": 551440,
+      "total_forks": 39027,
+      "avg_stars": 551440,
+      "avg_health": 61.8,
+      "avg_momentum": 64.5,
+      "top_language": "N/A",
+      "top_repo": "sindresorhus/awesome"
+    },
+    {
+      "org": "public-apis",
+      "repo_count": 1,
+      "total_stars": 504449,
+      "total_forks": 57210,
+      "avg_stars": 504449,
+      "avg_health": 83.5,
+      "avg_momentum": 74.0,
+      "top_language": "Python",
+      "top_repo": "public-apis/public-apis"
+    },
+    {
+      "org": "morluto",
+      "repo_count": 1,
+      "total_stars": 497095,
+      "total_forks": 119538,
+      "avg_stars": 497095,
+      "avg_health": 93.2,
+      "avg_momentum": 68.1,
+      "top_language": "TypeScript",
+      "top_repo": "morluto/rea"
+    },
+    {
+      "org": "react",
+      "repo_count": 3,
+      "total_stars": 482846,
+      "total_forks": 104223,
+      "avg_stars": 160948,
+      "avg_health": 74.2,
+      "avg_momentum": 34.8,
+      "top_language": "JavaScript",
+      "top_repo": "react/create-react-app"
+    },
+    {
+      "org": "freeCodeCamp",
+      "repo_count": 1,
+      "total_stars": 460186,
+      "total_forks": 47282,
+      "avg_stars": 460186,
+      "avg_health": 91.0,
+      "avg_momentum": 45.5,
+      "top_language": "TypeScript",
+      "top_repo": "freeCodeCamp/freeCodeCamp"
+    },
+    {
+      "org": "EbookFoundation",
+      "repo_count": 1,
+      "total_stars": 403678,
+      "total_forks": 67346,
+      "avg_stars": 403678,
+      "avg_health": 86.0,
+      "avg_momentum": 42.0,
+      "top_language": "Python",
+      "top_repo": "EbookFoundation/free-programming-books"
+    },
+    {
+      "org": "openclaw",
+      "repo_count": 1,
+      "total_stars": 396039,
+      "total_forks": 83163,
+      "avg_stars": 396039,
+      "avg_health": 85.8,
+      "avg_momentum": 54.0,
+      "top_language": "TypeScript",
+      "top_repo": "openclaw/openclaw"
+    },
+    {
+      "org": "github",
+      "repo_count": 4,
+      "total_stars": 395528,
+      "total_forks": 171376,
+      "avg_stars": 98882,
+      "avg_health": 83.8,
+      "avg_momentum": 51.0,
+      "top_language": "JavaScript",
+      "top_repo": "github/awesome-copilot"
+    },
+    {
+      "org": "donnemartin",
+      "repo_count": 1,
+      "total_stars": 380143,
+      "total_forks": 59511,
+      "avg_stars": 380143,
+      "avg_health": 72.2,
+      "avg_momentum": 74.2,
+      "top_language": "Python",
+      "top_repo": "donnemartin/system-design-primer"
+    },
+    {
+      "org": "nilbuild",
+      "repo_count": 1,
+      "total_stars": 373732,
+      "total_forks": 45503,
+      "avg_stars": 373732,
+      "avg_health": 89.5,
+      "avg_momentum": 53.6,
+      "top_language": "TypeScript",
+      "top_repo": "nilbuild/developer-roadmap"
+    },
+    {
+      "org": "anthropics",
+      "repo_count": 2,
+      "total_stars": 366327,
+      "total_forks": 49412,
+      "avg_stars": 183163,
+      "avg_health": 60.3,
+      "avg_momentum": 66.3,
+      "top_language": "TypeScript",
+      "top_repo": "anthropics/claude-code"
+    },
+    {
+      "org": "jwasham",
+      "repo_count": 1,
+      "total_stars": 365680,
+      "total_forks": 85232,
+      "avg_stars": 365680,
+      "avg_health": 74.8,
+      "avg_momentum": 53.7,
+      "top_language": "N/A",
+      "top_repo": "jwasham/coding-interview-university"
+    },
+    {
+      "org": "awesome-selfhosted",
+      "repo_count": 1,
+      "total_stars": 345510,
+      "total_forks": 16119,
+      "avg_stars": 345510,
+      "avg_health": 72.5,
+      "avg_momentum": 63.9,
+      "top_language": "N/A",
+      "top_repo": "awesome-selfhosted/awesome-selfhosted"
+    },
+    {
+      "org": "mattpocock",
+      "repo_count": 1,
+      "total_stars": 345383,
+      "total_forks": 29349,
+      "avg_stars": 345383,
+      "avg_health": 85.0,
+      "avg_momentum": 68.2,
+      "top_language": "Shell",
+      "top_repo": "mattpocock/skills"
+    },
+    {
+      "org": "vinta",
+      "repo_count": 1,
+      "total_stars": 339594,
+      "total_forks": 29214,
+      "avg_stars": 339594,
+      "avg_health": 75.5,
+      "avg_momentum": 83.2,
+      "top_language": "Python",
+      "top_repo": "vinta/awesome-python"
+    },
+    {
+      "org": "obra",
+      "repo_count": 1,
+      "total_stars": 336694,
+      "total_forks": 30049,
+      "avg_stars": 336694,
+      "avg_health": 85.8,
+      "avg_momentum": 67.4,
+      "top_language": "Shell",
+      "top_repo": "obra/superpowers"
+    },
+    {
+      "org": "affaan-m",
+      "repo_count": 1,
+      "total_stars": 321588,
+      "total_forks": 47064,
+      "avg_stars": 321588,
+      "avg_health": 88.0,
+      "avg_momentum": 68.2,
+      "top_language": "JavaScript",
+      "top_repo": "affaan-m/ECC"
+    },
+    {
+      "org": "deepseek-ai",
+      "repo_count": 1,
+      "total_stars": 293807,
+      "total_forks": 36958,
+      "avg_stars": 293807,
+      "avg_health": 79.8,
+      "avg_momentum": 66.4,
+      "top_language": "TypeScript",
+      "top_repo": "deepseek-ai/deepseek-harness"
+    },
+    {
+      "org": "practical-tutorials",
+      "repo_count": 1,
+      "total_stars": 291420,
+      "total_forks": 36903,
+      "avg_stars": 291420,
+      "avg_health": 82.2,
+      "avg_momentum": 42.1,
+      "top_language": "Python",
+      "top_repo": "practical-tutorials/project-based-learning"
+    },
+    {
+      "org": "tensorflow",
+      "repo_count": 2,
+      "total_stars": 278919,
+      "total_forks": 121853,
+      "avg_stars": 139459,
+      "avg_health": 78.9,
+      "avg_momentum": 18.9,
+      "top_language": "Python",
+      "top_repo": "tensorflow/models"
+    },
+    {
+      "org": "996icu",
+      "repo_count": 1,
+      "total_stars": 277229,
+      "total_forks": 20580,
+      "avg_stars": 277229,
+      "avg_health": 44.0,
+      "avg_momentum": 15.9,
+      "top_language": "N/A",
+      "top_repo": "996icu/996.ICU"
+    },
+    {
+      "org": "NousResearch",
+      "repo_count": 1,
+      "total_stars": 270873,
+      "total_forks": 61926,
+      "avg_stars": 270873,
+      "avg_health": 80.5,
+      "avg_momentum": 91.3,
+      "top_language": "Python",
+      "top_repo": "NousResearch/hermes-agent"
+    },
+    {
+      "org": "torvalds",
+      "repo_count": 1,
+      "total_stars": 257768,
+      "total_forks": 66879,
+      "avg_stars": 257768,
+      "avg_health": 75.8,
+      "avg_momentum": 68.1,
+      "top_language": "C",
+      "top_repo": "torvalds/linux"
+    },
+    {
+      "org": "multica-ai",
+      "repo_count": 1,
+      "total_stars": 240379,
+      "total_forks": 23883,
+      "avg_stars": 240379,
+      "avg_health": 34.6,
+      "avg_momentum": 61.9,
+      "top_language": "N/A",
+      "top_repo": "multica-ai/andrej-karpathy-skills"
+    },
+    {
+      "org": "anomalyco",
+      "repo_count": 1,
+      "total_stars": 232586,
+      "total_forks": 31890,
+      "avg_stars": 232586,
+      "avg_health": 77.5,
+      "avg_momentum": 59.6,
+      "top_language": "TypeScript",
+      "top_repo": "anomalyco/opencode"
+    },
+    {
+      "org": "TheAlgorithms",
+      "repo_count": 1,
+      "total_stars": 226768,
+      "total_forks": 51377,
+      "avg_stars": 226768,
+      "avg_health": 90.5,
+      "avg_momentum": 41.1,
+      "top_language": "Python",
+      "top_repo": "TheAlgorithms/Python"
+    },
+    {
+      "org": "firecrawl",
+      "repo_count": 1,
+      "total_stars": 219642,
+      "total_forks": 11579,
+      "avg_stars": 219642,
+      "avg_health": 82.8,
+      "avg_momentum": 67.6,
+      "top_language": "TypeScript",
+      "top_repo": "firecrawl/firecrawl"
+    },
+    {
+      "org": "yt-dlp",
+      "repo_count": 1,
+      "total_stars": 214870,
+      "total_forks": 19110,
+      "avg_stars": 214870,
+      "avg_health": 75.5,
+      "avg_momentum": 63.3,
+      "top_language": "Python",
+      "top_repo": "yt-dlp/yt-dlp"
+    }
+  ],
+  "languages": [
+    {
+      "language": "Python",
+      "repo_count": 72,
+      "percentage": 27.3,
+      "total_stars": 8335173,
+      "avg_stars": 115766
+    },
+    {
+      "language": "TypeScript",
+      "repo_count": 52,
+      "percentage": 19.7,
+      "total_stars": 6199204,
+      "avg_stars": 119215
+    },
+    {
+      "language": "JavaScript",
+      "repo_count": 26,
+      "percentage": 9.8,
+      "total_stars": 2891954,
+      "avg_stars": 111229
+    },
+    {
+      "language": "Go",
+      "repo_count": 20,
+      "percentage": 7.6,
+      "total_stars": 1388192,
+      "avg_stars": 69409
+    },
+    {
+      "language": "Java",
+      "repo_count": 15,
+      "percentage": 5.7,
+      "total_stars": 668688,
+      "avg_stars": 44579
+    },
+    {
+      "language": "Rust",
+      "repo_count": 13,
+      "percentage": 4.9,
+      "total_stars": 1104046,
+      "avg_stars": 84926
+    },
+    {
+      "language": "C++",
+      "repo_count": 12,
+      "percentage": 4.5,
+      "total_stars": 1087147,
+      "avg_stars": 90595
+    },
+    {
+      "language": "C",
+      "repo_count": 9,
+      "percentage": 3.4,
+      "total_stars": 682024,
+      "avg_stars": 75780
+    },
+    {
+      "language": "Jupyter Notebook",
+      "repo_count": 9,
+      "percentage": 3.4,
+      "total_stars": 698666,
+      "avg_stars": 77629
+    },
+    {
+      "language": "HTML",
+      "repo_count": 7,
+      "percentage": 2.7,
+      "total_stars": 481463,
+      "avg_stars": 68780
+    },
+    {
+      "language": "Shell",
+      "repo_count": 6,
+      "percentage": 2.3,
+      "total_stars": 1069997,
+      "avg_stars": 178332
+    },
+    {
+      "language": "Markdown",
+      "repo_count": 4,
+      "percentage": 1.5,
+      "total_stars": 980328,
+      "avg_stars": 245082
+    },
+    {
+      "language": "Scala",
+      "repo_count": 3,
+      "percentage": 1.1,
+      "total_stars": 59416,
+      "avg_stars": 19805
+    },
+    {
+      "language": "Lua",
+      "repo_count": 2,
+      "percentage": 0.8,
+      "total_stars": 76220,
+      "avg_stars": 38110
+    },
+    {
+      "language": "Ruby",
+      "repo_count": 2,
+      "percentage": 0.8,
+      "total_stars": 2588,
+      "avg_stars": 1294
+    },
+    {
+      "language": "C#",
+      "repo_count": 2,
+      "percentage": 0.8,
+      "total_stars": 39302,
+      "avg_stars": 19651
+    },
+    {
+      "language": "Erlang",
+      "repo_count": 1,
+      "percentage": 0.4,
+      "total_stars": 12348,
+      "avg_stars": 12348
+    },
+    {
+      "language": "MDX",
+      "repo_count": 1,
+      "percentage": 0.4,
+      "total_stars": 179892,
+      "avg_stars": 179892
+    },
+    {
+      "language": "Dart",
+      "repo_count": 1,
+      "percentage": 0.4,
+      "total_stars": 181596,
+      "avg_stars": 181596
+    },
+    {
+      "language": "Rich Text Format",
+      "repo_count": 1,
+      "percentage": 0.4,
+      "total_stars": 1171,
+      "avg_stars": 1171
+    }
+  ]
+}
